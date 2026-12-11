@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ловушки: как распознать манипуляцию и обезвредить её — Вадим Палий</title>
+<meta name="description" content="Методичка Вадима Палий: пять частых ловушек в разговоре и три контратаки на них">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://book.vadimpalii.pro/lovushki/">
+<meta property="og:description" content="Пять частых ловушек в разговоре и три контратаки на них">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Ловушки: как распознать манипуляцию и обезвредить её">
+<meta property="og:image" content="https://book.vadimpalii.pro/lovushki/img/sicarius.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Forum&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6EFE3}
+a{color:#B4532A}a:hover{color:#8A3A1C}
+.bk{background:#F6EFE3;color:#2B1F15;font-family:'Lora',serif;font-size:18px;line-height:1.7}
+.bk p{margin:0 0 18px}
+.bk strong{color:#2B1F15;font-weight:700}
+.bk-kick{display:block;font-family:'Forum',serif;font-size:12px;letter-spacing:.32em;color:#B4532A;font-weight:600}
+.bk-rule{height:1px;background:linear-gradient(90deg,transparent,#B8902E,transparent);margin:16px auto 0;width:220px}
+.bk-latin-caps{font-family:'Forum',serif;font-size:12px;letter-spacing:.3em;color:#B8902E}
+.bk-cover{position:relative;max-width:680px;margin:0 auto}
+.bk-cover-img{position:relative}
+.bk-cover img{width:100%;aspect-ratio:4/5;height:auto;object-fit:cover;object-position:50% 30%;display:block}
+.bk-cover-fade{position:absolute;left:0;right:0;bottom:0;height:0;display:none}
+.bk-cover-text{position:relative;margin-top:28px;padding:0 28px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
+.bk-cover h1{margin:0;font-family:'Forum',serif;font-size:clamp(42px,9vw,64px);line-height:1.02;font-weight:700;letter-spacing:.04em}
+.bk-cover-sub{margin:0 !important;max-width:460px;font-style:italic;color:#5A4532;font-size:17px;line-height:1.5}
+.bk-main{max-width:640px;margin:0 auto;padding:40px 24px 60px}
+.bk-ch{text-align:center;padding:64px 0 26px}
+.bk-ch h2{margin:10px 0 0;font-family:'Forum',serif;font-size:clamp(26px,5.4vw,36px);line-height:1.2;font-weight:700;letter-spacing:.02em}
+.bk-arch{width:min(320px,82%);aspect-ratio:4/5;margin:0 auto 26px;border-radius:200px 200px 16px 16px;overflow:hidden;box-shadow:0 18px 40px #3A28182e}
+.bk-arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.bk-arch-sm{width:min(240px,64%);margin:30px auto 18px}
+.bk-h3{font-family:'Forum',serif;font-size:21px;font-weight:700;letter-spacing:.02em;margin:38px 0 14px;color:#2B1F15}
+.bk-motto{text-align:center;font-style:italic;font-size:20px;line-height:1.45;color:#6A4B2E;margin:0 0 28px !important}
+.bk-card{margin:56px 0 18px;padding:26px 22px 22px;background:#FFFBF3;border:1px solid #E2D2B4;border-radius:22px;text-align:center;box-shadow:0 14px 32px #3A28181a;position:relative}
+.bk-card::before{content:"";position:absolute;inset:7px;border:1px solid #B8902E55;border-radius:16px;pointer-events:none}
+.bk-card h3{margin:8px 0 4px;font-family:'Forum',serif;font-size:clamp(26px,5.6vw,34px);font-weight:700;letter-spacing:.03em}
+.bk-lat{display:block;font-family:'Forum',serif;font-size:15px;letter-spacing:.2em;color:#B8902E}
+.bk-pron{display:block;font-size:14px;font-style:italic;color:#8A6A3A;margin-top:4px}
+.bk-panel{background:#FFFBF3;border:1px solid #E7D9BE;border-radius:16px;padding:16px 18px 2px;margin:0 0 18px}
+.bk-shield{border-left:4px solid #B4532A}
+.bk-label{display:inline-block;font-family:'Forum',serif;font-size:11px;letter-spacing:.24em;color:#B4532A;font-weight:700;text-transform:uppercase;margin-bottom:6px}
+.bk-label-out{display:block;margin:6px 0 10px}
+.bk-plays{display:flex;flex-direction:column;gap:10px;margin:0 0 20px}
+.bk-play{background:#FFFBF3;border:1px solid #E7D9BE;border-radius:14px;padding:12px 16px 0}
+.bk-play p{margin:6px 0 12px;font-size:17px}
+.bk-chip{display:inline-block;font-family:'Forum',serif;font-size:10.5px;letter-spacing:.16em;font-weight:700;color:#8A3A1C;background:#B4532A14;border:1px solid #B4532A40;border-radius:999px;padding:3px 10px;text-transform:uppercase}
+.bk-plaque{background:linear-gradient(135deg,#B4532A,#8E3A1C);color:#FFF6E8;border-radius:18px;padding:20px 22px 4px;margin:6px 0 24px;box-shadow:0 14px 30px #8E3A1C33}
+.bk-plaque .bk-label{color:#F6D9A8}
+.bk-plaque p{font-size:19px;line-height:1.5;font-style:italic}
+.bk-plaque strong{color:#FFF6E8}
+.bk-list{padding:0;margin:0 0 20px;list-style:none}
+.bk-list li{position:relative;padding-left:24px;margin-bottom:10px}
+.bk-list li::before{content:"";position:absolute;left:4px;top:.62em;width:7px;height:7px;background:#B8902E;transform:rotate(45deg)}
+ol.bk-list{counter-reset:n}
+ol.bk-list li{counter-increment:n;padding-left:32px}
+ol.bk-list li::before{content:counter(n);background:none;transform:none;top:0;left:0;font-family:'Forum',serif;font-weight:700;color:#B4532A;width:auto;height:auto}
+.bk-roles{display:grid;gap:12px;margin:0 0 22px}
+.bk-role{background:#FFFBF3;border:1px solid #E7D9BE;border-radius:16px;padding:16px 18px 6px}
+.bk-role p{margin:6px 0 10px;font-size:16.5px}
+.bk-who{font-family:'Forum',serif;font-size:18px;font-weight:700}
+.bk-chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.bk-invite{background:#EFE2C8;border-radius:18px;padding:18px 20px 20px;margin:10px 0 20px;text-align:center}
+.bk-invite p{font-size:16.5px}
+.bk-btn{display:inline-block;font-family:'Forum',serif;font-size:13px;letter-spacing:.12em;font-weight:700;color:#FFF6E8 !important;background:linear-gradient(135deg,#C9612F,#9A4220);padding:12px 22px;border-radius:999px;text-decoration:none;box-shadow:0 8px 20px #9A422033;margin:4px 0;vertical-align:middle}
+.bk-btn:hover{filter:brightness(1.08)}
+.bk-end{max-width:640px;margin:0 auto;padding:30px 24px 140px;text-align:center}
+.bk-sticky{position:sticky;bottom:0;z-index:5;background:#2B1F15F2;color:#F6EFE3;padding:12px 18px;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;box-shadow:0 -10px 30px #00000026}
+.bk-sticky p{margin:0;font-size:15px;line-height:1.35;max-width:420px}
+.bk-sticky strong{color:#E9C77A}
+
+.bk-emb{width:104px;height:104px;margin:0 auto 14px;border-radius:50%;box-shadow:0 10px 24px #3A281833}
+.bk-emb svg,.bk-med{width:100%;height:100%;display:block}
+.bk-face{width:min(320px,84%);margin:60px auto 22px;aspect-ratio:5/7.4;background:linear-gradient(160deg,#FFFBF3,#F1E4C8);border:1.5px solid #B8902E;border-radius:22px;box-shadow:0 22px 44px #3A28182b,inset 0 0 0 7px #FFFBF3,inset 0 0 0 8px #B8902E77;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:26px 22px;box-sizing:border-box;position:relative}
+.bk-face-top{position:absolute;top:22px;left:24px;right:24px;display:flex;justify-content:space-between;font-family:'Forum',serif;font-size:11px;letter-spacing:.16em;color:#8A3A1C;font-weight:700}
+.bk-face-emb{width:96px;height:96px;margin-bottom:14px}.bk-face-emb .bk-med{border-radius:50%;box-shadow:0 6px 16px #3A281833}
+.bk-face-emb svg{width:100%;height:100%}
+.bk-face h3{margin:0;font-family:'Forum',serif;font-size:clamp(24px,5vw,30px);line-height:1.15;font-weight:700}
+.bk-face-rule{width:60px;height:1px;background:#B8902E;margin:14px 0}
+.bk-face-motto{margin:0 !important;font-style:italic;font-size:16px !important;line-height:1.45;color:#5A4532}
+.bk-face-bot{position:absolute;bottom:20px;left:0;right:0;font-family:'Forum',serif;font-size:10px;letter-spacing:.24em;color:#B8902E}
+.bk-deck{margin:40px 0 14px;padding:22px 16px 18px;background:#EFE2C8;border-radius:22px}
+.bk-deck-head{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:16px}
+.bk-deck-head svg,.bk-deck-head .bk-med{width:40px;height:40px;flex:none}
+.bk-deck-head .bk-kick{display:inline}
+.bk-deck-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.bk-mini{aspect-ratio:5/7;border-radius:10px;background:#E4D3B2;border:1px solid #B8902E44;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:6px;text-align:center;opacity:.7}
+.bk-mini.open{opacity:1;background:#FFFBF3;border:1.5px solid #B8902E;box-shadow:0 8px 18px #3A281826}
+.bk-mini-nm{font-family:'Forum',serif;font-size:10.5px;line-height:1.2;font-weight:600;color:#2B1F15;max-width:100%;overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto}
+.bk-mini-tag{font-family:'Forum',serif;font-size:8.5px;letter-spacing:.14em;color:#B4532A;font-weight:700;text-transform:uppercase}
+.bk-deck-note{margin:14px 0 0 !important;text-align:center;font-size:15px !important;font-style:italic;color:#5A4532}
+.bk-langs{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:8px 0 26px}
+.bk-lang{background:#FFFBF3;border:1px solid #E2D2B4;border-radius:16px;padding:14px 10px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.bk-lang svg,.bk-lang .bk-med{width:54px;height:54px}
+.bk-lang-nm{font-family:'Forum',serif;font-size:14px;font-weight:700}
+.bk-lang-q{font-size:13px;line-height:1.35;font-style:italic;color:#5A4532}
+
+.bk-cover-shade{position:absolute;left:0;right:0;bottom:0;height:46%;background:linear-gradient(180deg,#1A120A00,#1A120ACC 55%,#1A120AF2)}
+.bk-cover-title{position:absolute;left:0;right:0;bottom:26px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px;padding:0 20px}
+.bk-cover-title h1{color:#F6EFE3 !important;text-shadow:0 4px 24px #00000080}
+.bk-cover-author{font-family:'Forum',serif;font-size:13px;letter-spacing:.34em;color:#E9C77A;font-weight:600}
+.bk-caption{text-align:center;font-size:13px !important;font-style:italic;color:#8A6A3A;margin:-14px 0 6px !important;letter-spacing:.02em}
+.bk-cta{margin:18px 0 22px;padding:18px 20px;background:#FFFBF3;border:1px solid #E2D2B4;border-left:4px solid #B4532A;border-radius:16px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.bk-cta p{margin:0 !important;font-size:17px}
+.bk-btn{display:inline-flex !important;align-items:center;gap:9px}
+.bk-btn svg{flex:none}
+.bk-gift{display:flex;gap:14px;align-items:flex-start;margin:18px 0 22px;padding:18px 20px;background:#EFE2C8;border-radius:16px}
+.bk-gift svg{flex:none;margin-top:2px}
+.bk-gift p{margin:0 !important}
+.bk-sign{margin-top:34px !important;line-height:1.5;color:#4A3726}
+@media (max-width:520px){.bk{font-size:17px}.bk-sticky p{font-size:13.5px;text-align:center}}
+.bk-sticky{transition:transform .4s ease,opacity .4s ease}.bk-sticky.bk-hide{transform:translateY(110%);opacity:0;pointer-events:none}
+
+/* === Гайдлайн v0.2 (29.11.2026): шрифты и сетка карты === */
+.bk-cover h1,.bk-ch h2,.bk-h3,.bk-card h3,.bk-who,.bk-face h3,.bk-mini-nm,.bk-lang-nm{font-family:'Cormorant Garamond',serif !important;font-weight:700;letter-spacing:0}
+.bk-kick,.bk-latin-caps,.bk-lat,.bk-label,.bk-chip,ol.bk-list li::before,.bk-btn,.bk-face-top,.bk-face-bot,.bk-mini-tag,.bk-cover-author{font-weight:400 !important}
+.bk-lat,.bk-latin-caps{color:#86651D;text-transform:uppercase}
+.bk-face{display:block !important;padding:0 !important;container-type:inline-size}
+.bk-face-top{top:5.4% !important;left:8.5% !important;right:8.5% !important;font-size:3.8cqw !important;letter-spacing:.18em !important}
+.bk-face-emb{position:absolute;top:14%;left:50%;width:31%;height:auto;aspect-ratio:1;margin:0 0 0 -15.5%}
+.bk-face-emb img,.bk-face-emb .bk-med{width:100%;height:100%}
+.bk-face h3{position:absolute;top:37.8%;left:8%;right:8%;height:14.9%;display:flex;align-items:center;justify-content:center;font-size:10cqw !important;line-height:1.05 !important;hyphens:manual}
+.bk-face .bk-lat{position:absolute;top:54%;left:0;right:0;font-size:5cqw;letter-spacing:.22em}
+.bk-face .bk-pron{position:absolute;top:59%;left:3%;right:3%;margin:0;font-size:4.2cqw;white-space:nowrap}
+.bk-face-rule{position:absolute;top:65.8%;left:35%;width:30% !important;margin:0 !important;height:6px !important;background:linear-gradient(#B8902E,#B8902E) left center/40% 1px no-repeat,linear-gradient(#B8902E,#B8902E) right center/40% 1px no-repeat !important}
+.bk-face-rule:before{content:"";position:absolute;left:50%;top:50%;width:5px;height:5px;background:#B8902E;transform:translate(-50%,-50%) rotate(45deg)}
+.bk-face.bk-face-dark{background:linear-gradient(160deg,#2A221C,#14100C);border-color:#6E6256;box-shadow:0 22px 44px #0000004d,inset 0 0 0 7px #1E1813,inset 0 0 0 8px #8C7A5E88}
+.bk-face-dark h3{color:#F2E8D3}.bk-face-dark .bk-face-top{color:#C9A24A}.bk-face-dark .bk-lat{color:#D4AF37}.bk-face-dark .bk-pron{color:#B9A27A}.bk-face-dark .bk-face-motto{color:#D8C7A6}.bk-face-dark .bk-face-bot{color:#C9A24A !important}
+.bk-face-motto{position:absolute;top:69.8%;left:10%;right:10%;font-size:4.8cqw !important;line-height:1.42 !important}
+.bk-face-bot{bottom:5% !important;font-size:3.5cqw !important;letter-spacing:.26em !important;color:#86651D !important}
+
+.bk-cover img{object-position:50% 22%}
+.bk-cover-title h1{font-size:clamp(44px,11vw,72px)}
+.lv-sub{display:block;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(20px,5vw,26px);line-height:1.2;color:#F6EFE3;text-shadow:0 2px 14px #000a;max-width:520px}
+.bk-cover-sub{font-size:17px}
+.lv-split{display:grid;gap:10px;margin:4px 0 22px}
+.lv-split .bk-panel{margin:0;padding:14px 18px 4px}
+.lv-split .bk-panel p{font-size:16.5px;margin:4px 0 12px}
+.lv-hide{border-left:4px solid #86651D}
+.lv-open{border-left:4px solid #B4532A}
+.lv-lead{font-style:italic;color:#5A4532;text-align:center;font-size:19px;line-height:1.5;margin:-4px 0 26px !important}
+.lv-know{border-left:4px solid #86651D}
+/* Карточка ловушки: слоган крупнее на тёмной карте */
+.bk-face-dark .bk-face-motto{font-size:5.6cqw !important}
+/* Карта контратаки: лицо и оборот */
+.lv-kpair{display:flex;justify-content:center;gap:22px;margin:54px auto 8px;width:100%}
+.lv-kpair img{display:block;width:min(340px,88vw);height:auto;filter:drop-shadow(0 16px 26px #3A281830)}
+.lv-kpair .b{display:none}
+.lv-kpair.flip .f{display:none}.lv-kpair.flip .b{display:block}
+.lv-seg{display:flex;justify-content:center;margin:12px 0 6px}
+.lv-seg button{font-family:'Forum',serif;font-size:12px;letter-spacing:.2em;padding:9px 18px;border:1px solid #B8902E;background:#FFFBF3;color:#86651D;cursor:pointer}
+.lv-seg button:first-child{border-radius:999px 0 0 999px}.lv-seg button:last-child{border-radius:0 999px 999px 0;border-left:0}
+.lv-seg button.on{background:#B8902E;color:#2B1F15}
+.lv-fac{display:block;text-align:center;font-family:'Forum',serif;font-size:12px;letter-spacing:.26em;color:#86651D;margin:10px 0 22px}
+.lv-formula{background:#F3DDCB;border-left:4px solid #B4532A;border-radius:16px;padding:16px 18px 4px;margin:0 0 18px}
+.lv-formula .bk-label{color:#8A3A1C}
+.lv-formula p{font-weight:700;font-size:18px;line-height:1.55}
+.lv-formula p span{white-space:nowrap}
+@media (min-width:860px){
+ .bk-main{max-width:680px}
+ .lv-kpair{width:calc(100% + 120px);margin-left:-60px}
+ .lv-kpair img{width:360px}
+ .lv-kpair .b,.lv-kpair.flip .f{display:block}
+ .lv-seg{display:none}
+}
+
+/* Примеры манипуляций */
+.lv-ex{display:grid;gap:12px;margin:6px 0 22px}
+.lv-exc{background:#FFFBF3;border:1px solid #E7D9BE;border-radius:16px;padding:16px 18px 10px}
+.lv-exc q{display:block;font-family:'Cormorant Garamond',serif;font-weight:600;font-style:italic;font-size:22px;line-height:1.25;color:#2B1F15;margin:0 0 10px;quotes:none}
+.lv-exc div{font-size:15.5px;line-height:1.45;margin:0 0 6px;color:#4A3726}
+.lv-exc b{font-family:'Forum',serif;font-weight:400;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#86651D;margin-right:6px}
+.lv-exc div.hit b{color:#B4532A}
+@media (min-width:760px){.lv-ex{grid-template-columns:1fr 1fr}.lv-ex .lv-exc:last-child{grid-column:1/-1}}
+/* Разбор контратаки */
+.lv-scene{background:#FFFBF3;border:1px solid #E2D2B4;border-radius:18px;overflow:hidden;margin:4px 0 14px}
+.lv-scene .hd{padding:12px 18px;background:#EFE2C8;font-family:'Forum',serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#6A4B2E}
+.lv-scene .hd a{color:#8A3A1C;text-decoration:none;border-bottom:1px solid #B4532A66}
+.lv-st{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:11px 18px;border-top:1px solid #EFE2C8;font-size:16.5px;line-height:1.45}
+.lv-st b{font-family:'Forum',serif;font-weight:400;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:#86651D;padding-top:4px}
+.lv-st i{color:#8A6A3A}
+.lv-st.hit{background:#F3DDCB;box-shadow:inset 4px 0 0 #B4532A}.lv-st.hit b{color:#8A3A1C}.lv-st.hit span{font-weight:700}
+.lv-alt{margin:0 0 20px;padding:0 4px}
+.lv-alt .bk-label{display:block;margin-bottom:6px}
+.lv-alt p{font-size:16px !important;margin:0 0 8px !important;color:#4A3726}
+.lv-alt a{font-family:'Forum',serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8A3A1C;text-decoration:none;margin-right:6px}
+
+.lv-wide{position:relative}
+@media (min-width:1000px){.lv-wide{width:940px;left:50%;margin-left:-470px}}
+/* Автор */
+.lv-author{display:grid;gap:18px;align-items:center;margin:8px 0 10px}
+.lv-author .bk-arch{margin:0 auto}
+.lv-regs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0 22px}
+.lv-reg{background:#FFFBF3;border:1px solid #E7D9BE;border-radius:14px;padding:12px 14px;text-align:center}
+.lv-reg b{display:block;font-family:'Cormorant Garamond',serif;font-size:30px;line-height:1.05;color:#8A3A1C}
+.lv-reg span{display:block;font-size:13.5px;line-height:1.35;color:#5A4532;margin-top:4px}
+.lv-decks{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 20px}
+.lv-deck{display:flex;align-items:center;gap:7px;background:#FFFBF3;border:1px solid #E7D9BE;border-radius:999px;padding:5px 12px 5px 6px;font-family:'Forum',serif;font-size:13px;letter-spacing:.08em}
+.lv-deck i{width:18px;height:18px;border-radius:50%;display:block}
+/* Цена вопроса */
+.lv-price{display:grid;gap:10px;margin:6px 0 22px}
+.lv-ph{display:none}
+.lv-pr{display:grid;gap:0;border-radius:16px;overflow:hidden;border:1px solid #E7D9BE}
+.lv-pr div{padding:12px 16px 12px 44px;position:relative;font-size:16.5px;line-height:1.45}
+.lv-pr div:before{position:absolute;left:16px;top:12px;font-family:'Forum',serif;font-size:17px}
+.lv-no{background:#EFE2C8;color:#5A4532}.lv-no:before{content:"✕";color:#86651D}
+.lv-yes{background:#FFFBF3;color:#2B1F15}.lv-yes:before{content:"✓";color:#B4532A}
+@media (min-width:700px){
+ .lv-ph{display:grid;grid-template-columns:1fr 1fr;gap:0;font-family:'Forum',serif;font-size:12px;letter-spacing:.24em;text-transform:uppercase;padding:0 2px}
+ .lv-ph span{padding:0 16px}.lv-ph span:first-child{color:#86651D}.lv-ph span:last-child{color:#B4532A}
+ .lv-pr{grid-template-columns:1fr 1fr}
+}
+.lv-good{text-align:center;font-style:italic;font-size:19px;line-height:1.5;color:#6A4B2E}
+/* Колода */
+.lv-mini{cursor:pointer;text-decoration:none;color:inherit;position:relative;padding-top:16px !important}
+.lv-mini .n{position:absolute;top:6px;left:0;right:0;font-family:'Forum',serif;font-size:9px;letter-spacing:.14em;color:#86651D}
+.bk-mini.lv-mini:not(.open) .bk-mini-tag{color:#86651D}
+.bk-mini.sel{outline:2px solid #B4532A;outline-offset:1px;opacity:1}
+.lv-info{margin:14px 0 0;background:#FFFBF3;border:1px solid #E2D2B4;border-radius:14px;padding:12px 16px;min-height:72px;font-size:15.5px;line-height:1.45}
+.lv-info .t{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:20px}
+.lv-info .l{display:block;font-style:italic;color:#86651D;font-size:14px}
+.lv-info .h{color:#8A6A3A;font-style:italic}
+/* Формула */
+.lv-steps{display:grid;gap:10px;margin:8px 0 22px;counter-reset:st}
+.lv-step{background:#FFFBF3;border:1px solid #E7D9BE;border-radius:16px;padding:14px 18px 2px;position:relative}
+.lv-step .bk-label{font-size:13px}
+.lv-step .num{float:right;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:28px;line-height:1;color:#B8902E}
+.lv-step p{font-size:16.5px;margin:4px 0 12px}
+.lv-step.hit{background:#F3DDCB;border-color:#E2B89C;border-left:4px solid #B4532A}
+.lv-step.hit .num{color:#B4532A}
+.lv-chain{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:6px 5px;margin:4px 0 22px;font-family:'Forum',serif;font-size:12px;letter-spacing:.12em}@media (min-width:700px){.lv-chain{font-size:14px;gap:8px 10px;letter-spacing:.16em}}
+.lv-chain span{padding:6px 10px;border-radius:999px;background:#FFFBF3;border:1px solid #B8902E;color:#2B1F15}
+.lv-chain span.hit{background:#B4532A;border-color:#B4532A;color:#FFF6E8}
+.lv-chain em{font-style:normal;color:#B8902E}
+
+.lv-note{font-size:16px !important;font-style:italic;color:#5A4532;text-align:center}
+/* Таблицы */
+.lv-t{width:100%;border-collapse:separate;border-spacing:0;margin:6px 0 24px;font-size:15px;line-height:1.45}
+.lv-t th{font-family:'Forum',serif;font-weight:400;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:#86651D;text-align:left;padding:10px 12px;border-bottom:1px solid #B8902E}
+.lv-t td{padding:12px;vertical-align:top;border-bottom:1px solid #E7D9BE;background:#FFFBF3}
+.lv-t td:first-child{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:19px;line-height:1.2;background:transparent}
+.lv-t td.best{background:#F3DDCB;box-shadow:inset 3px 0 0 #B4532A}
+.lv-t td.best:before{content:"★ ";color:#B4532A}
+.lv-t td.hit{font-weight:700}
+.lv-t td.mute{color:#8A6A3A;font-style:italic}
+.lv-t td[colspan]{text-align:left}
+.lv-star{font-size:15px !important;color:#5A4532}
+.lv-star b{color:#B4532A}
+@media (max-width:759px){
+ .lv-t,.lv-t tbody,.lv-t tr,.lv-t td{display:block;width:auto}
+ .lv-t thead{display:none}
+ .lv-t tr{background:#FFFBF3;border:1px solid #E2D2B4;border-radius:16px;margin:0 0 14px;padding:4px 0 6px;overflow:hidden}
+ .lv-t td{border:0;padding:8px 16px;background:transparent;font-size:16px}
+ .lv-t td:first-child{font-size:22px;padding:12px 16px 6px;border-bottom:1px solid #E7D9BE;margin-bottom:4px}
+ .lv-t td:not(:first-child):before{content:attr(data-l);display:block;font-family:'Forum',serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#86651D;font-weight:400;font-style:normal;margin-bottom:2px}
+ .lv-t td.best{background:#F3DDCB;box-shadow:inset 4px 0 0 #B4532A}
+ .lv-t td.best:before{content:"★ " attr(data-l);color:#8A3A1C}
+}
+/* Арсенал */
+.lv-ars{display:grid;grid-template-columns:1fr 1fr;gap:14px 12px;margin:10px 0 18px}
+.lv-ars a,.lv-ars div{display:block;text-align:center;text-decoration:none}
+.lv-ars img{display:block;width:100%;height:auto;filter:drop-shadow(0 8px 14px #3A281824)}
+.lv-ars .tg{display:inline-block;margin-top:6px;font-family:'Forum',serif;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;padding:3px 10px;border-radius:999px}
+.lv-ars .in{color:#8A3A1C;background:#B4532A14;border:1px solid #B4532A40}
+.lv-ars .out{color:#86651D;border:1px solid #B8902E66}
+.lv-ars .lock img{opacity:.62;filter:grayscale(.25) drop-shadow(0 8px 14px #3A281818)}
+@media (min-width:560px){.lv-ars{grid-template-columns:repeat(3,1fr)}}@media (min-width:1000px){.lv-ars{grid-template-columns:repeat(5,1fr)}}
+/* Интенсив */
+.lv-final{background:#2B1F15;color:#F6EFE3;border-radius:22px;padding:26px 22px 24px;margin:20px 0 10px}
+.lv-final p{color:#E8DCC6}
+.lv-final strong{color:#E9C77A}
+.lv-final .bk-list li::before{background:#D4AF37}
+.lv-final .bk-kick{color:#E9C77A;margin-bottom:10px}
+.lv-final h3{font-family:'Cormorant Garamond',serif;font-size:28px;line-height:1.15;margin:0 0 14px;color:#F6EFE3}
+.lv-btn-gold{display:inline-flex;align-items:center;gap:9px;font-family:'Forum',serif;font-size:14px;letter-spacing:.12em;color:#2B1F15 !important;background:linear-gradient(135deg,#F3D77A,#D4AF37 55%,#B8902E);padding:14px 24px;border-radius:999px;text-decoration:none;box-shadow:0 10px 24px #0005}
+.bk-sticky .bk-btn{white-space:nowrap}
+@media (max-width:640px){.bk-sticky{flex-wrap:nowrap;gap:12px;padding:10px 14px;justify-content:space-between}.bk-sticky p{text-align:left !important;font-size:14px}.lv-sx{display:none}.bk-sticky .bk-btn{padding:10px 16px;font-size:12px}}
+.lv-info{position:sticky;bottom:74px;box-shadow:0 -6px 18px #3A28181a;z-index:2}
+.lv-toc{display:grid;gap:6px;margin:0 0 10px;padding:16px 18px;background:#EFE2C8;border-radius:18px;font-size:16px}
+.lv-toc a{color:#2B1F15;text-decoration:none;display:flex;gap:12px}
+.lv-toc a span{font-family:'Forum',serif;color:#B4532A;min-width:30px}
+.lv-t2 td.best:before{content:none}@media (max-width:759px){.lv-t2 td.best:before{content:attr(data-l)}}</style>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+ym(114400764,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});
+(function(){function g(n){try{ym(114400764,"reachGoal",n)}catch(e){}}
+if(/\/thanks/.test(location.pathname))g("purchase");
+if(/\/pay/.test(location.pathname))g("pay_page");
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.href||"";
+if(/\/pay(\.html)?(\?|$)/.test(h))g("click_buy");else if(/t\.me\//.test(h))g("to_bot");
+if(/cardsofinfluence/.test(h)&&!/cardsofinfluence/.test(location.hostname))g("to_intensive");
+if(/dengi\.vadimpalii/.test(h)&&!/dengi/.test(location.hostname))g("to_dengi");},true);})();
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114400764" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</head>
+<body>
+<div class="bk" style="width:100%;min-height:100%">
+<header class="bk-cover"><div class="bk-cover-img"><img src="img/sicarius.jpg" alt="Сикарий в капюшоне в тени колонн"><div class="bk-cover-shade"></div>
+<div class="bk-cover-title"><span class="bk-cover-author">ВАДИМ ПАЛИЙ · МЕТОДИЧКА</span><h1>ЛОВУШКИ</h1><span class="lv-sub">как распознать манипуляцию и обезвредить её</span></div></div>
+<div class="bk-cover-text"><span class="bk-latin-caps">NON · VI · SED · VERBO</span></div></header>
+<main class="bk-main">
+<section class="bk-ch" id="author">
+<span class="bk-kick">АВТОР</span><h2>Вадим Палий</h2><div class="bk-rule"></div></section>
+<div class="bk-arch bk-arch-sm"><img src="img/author.jpg" alt="Вадим Палий выступает с микрофоном"></div>
+<p>Предприниматель, инвестор, бизнес-ментор и тренер по коммуникациям. За каждым результатом — тысячи переговоров и приёмы, проверенные на практике.</p>
+<div class="lv-regs">
+<div class="lv-reg"><b>43</b><span>проданные франшизы с чеком от 5 000 $</span></div>
+<div class="lv-reg"><b>12 млн $</b><span>инвестиций привлечено в туристические проекты</span></div>
+<div class="lv-reg"><b>8</b><span>построенных отделов продаж</span></div>
+<div class="lv-reg"><b>350</b><span>предпринимателей и экспертов прошли мои программы</span></div>
+</div>
+<p><strong>«Карты влияния» — моя методология коммуникаций.</strong> Каждый приём — карта с латинским именем и формулой. Карты собраны в пять колод и разыгрываются в парах и тройках, как в игре, пока приём не станет навыком.</p>
+<div class="lv-decks"><span class="lv-deck"><i style="background:#691A55"></i>Статус</span><span class="lv-deck"><i style="background:#116D4D"></i>Выгода</span><span class="lv-deck"><i style="background:#1B3F8B"></i>Доверие</span><span class="lv-deck"><i style="background:#A91B1F"></i>Давление</span><span class="lv-deck"><i style="background:#151111"></i>Ловушки</span></div>
+<p>Четыре колоды — как честно влиять на решения. Пятая — как распознать, когда влияют на вас нечестно, и ответить. Ей и посвящена эта методичка.</p>
+<div class="bk-cta"><p>Полная история методологии и разбор колод — в книге «Карты влияния».</p><a class="bk-btn" href="https://book.vadimpalii.pro/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Читать книгу</span></a></div>
+<section class="bk-ch" id="toc">
+<span class="bk-kick">СОДЕРЖАНИЕ</span><h2>Что внутри</h2><div class="bk-rule"></div></section>
+<nav class="lv-toc"><a href="#chto"><span>I</span>Что такое ловушки</a><a href="#price"><span>II</span>Цена вопроса</a><a href="#kontr"><span>III</span>Как противодействовать ловушкам</a><a href="#traps"><span>IV</span>5 частых ловушек и контратаки к ним</a><a href="#deck"><span>V</span>Вся колода ловушек</a><a href="#intensive"><span>VI</span>Интенсив «Карты влияния»</a></nav>
+<section class="bk-ch" id="chto">
+<span class="bk-kick">ЧАСТЬ I</span><h2>Что такое ловушки</h2><div class="bk-rule"></div></section>
+<p>Ловушка — это манипуляция или провокация в разговоре: приём, который подталкивает вас к эмоциям или решению, которое вы не приняли бы с ясной головой. В методологии «Карты влияния» ловушки собраны в колоду «Сикарии».</p>
+<p>Четыре колоды методологии — Статус, Выгода, Доверие и Давление — честные рычаги влияния. Собеседник видит, чем его убеждают, и решает сам. Ловушка работает иначе: она бьёт по чувствам — вине, стыду, неловкости, страху отстать.</p>
+<div class="lv-split">
+<div class="bk-panel lv-hide"><span class="bk-label">Манипуляция</span><p>прячет цель: вам кажется, что вы решаете сами.</p></div>
+<div class="bk-panel lv-open"><span class="bk-label">Провокация</span><p>бьёт открыто: цель — вывести вас из себя, чтобы вы потеряли позицию.</p></div>
+</div>
+<p>Ловушку часто не видно, пока в неё не наступишь. Поэтому первый навык — узнать её, второй — обезвредить.</p>
+<h4 class="bk-h3">Как это звучит в жизни</h4>
+<p>Ловушку узнают не по названию, а по трём признакам: что говорят, чего добиваются и куда бьют.</p>
+<div class="lv-ex">
+<div class="lv-exc"><q>«Ты же у нас самый ответственный — возьмёшь ещё и этот проект?»</q><div><b>Цель</b>нагрузить вас сверх договорённого.</div><div class="hit"><b>Бьёт по</b>самолюбию: откажетесь — перестанете быть «ответственным».</div></div>
+<div class="lv-exc"><q>«Да это мелочь, просто подпиши».</q><div><b>Цель</b>провести серьёзное решение как пустяк.</div><div class="hit"><b>Бьёт по</b>неловкости: спорить из-за «мелочи» — мелочно.</div></div>
+<div class="lv-exc"><q>«Опять ты всё усложняешь».</q><div><b>Цель</b>снять ваш вопрос с обсуждения.</div><div class="hit"><b>Бьёт по</b>стыду: после ярлыка любой ответ звучит как оправдание.</div></div>
+<div class="lv-exc"><q>«Люди говорят, что вы не держите слово».</q><div><b>Цель</b>выбить вас из уверенности.</div><div class="hit"><b>Бьёт по</b>страху за репутацию: источник не назван — спорить не с кем.</div></div>
+<div class="lv-exc"><q>«Скажите честно: кто у вас в отделе работает хуже всех?»</q><div><b>Цель</b>втянуть вас в чужой конфликт.</div><div class="hit"><b>Бьёт по</b>вежливости: любой ответ вам навредит.</div></div>
+</div>
+<p>У каждой такой фразы есть имя — это карта колоды «Ловушки». Ниже — что стоит на кону, как отвечать и пять самых частых ловушек с разбором ответа.</p>
+<section class="bk-ch" id="price">
+<span class="bk-kick">ЧАСТЬ II</span><h2>Цена вопроса</h2><div class="bk-rule"></div></section>
+<p>Кто не умеет отвечать на ловушки, платит за это деньгами, нервами и уважением. Кто умеет — держит разговор в своих руках.</p>
+<div class="lv-price"><div class="lv-ph"><span>Если не умеете</span><span>Если умеете</span></div><div class="lv-pr"><div class="lv-no">Соглашаетесь на условия, которых не обсуждали</div><div class="lv-yes">Создаёте прозрачные договорённости и добиваетесь их выполнения</div></div><div class="lv-pr"><div class="lv-no">Уступаете «мелочи»: доплаты, скидки, лишнюю работу</div><div class="lv-yes">Сохраняете цену и свои границы</div></div><div class="lv-pr"><div class="lv-no">Оправдываетесь и теряете позицию</div><div class="lv-yes">Отвечаете спокойно, и разговор ведёте вы</div></div><div class="lv-pr"><div class="lv-no">Срываетесь или молчите — потом жалеете</div><div class="lv-yes">Отвечаете в моменте, без ссоры</div></div><div class="lv-pr"><div class="lv-no">Прокручиваете вечером «надо было ответить…»</div><div class="lv-yes">Не уносите разговор домой</div></div><div class="lv-pr"><div class="lv-no">С вами так играют снова и снова</div><div class="lv-yes">С вами перестают так играть: уважение растёт</div></div></div>
+<p class="lv-good">Хорошая новость: ловушек много, но устроены они похоже. Достаточно узнавать их и знать одну формулу ответа.</p>
+<section class="bk-ch" id="kontr">
+<span class="bk-kick">ЧАСТЬ III</span><h2>Как противодействовать ловушкам</h2><div class="bk-rule"></div></section>
+<p>На любую ловушку отвечайте одной формулой из четырёх шагов: Стойка → Щит → Удар → Захват. В некоторых приёмах Удар и Захват — это одна фраза.</p>
+<div class="lv-chain"><span>СТОЙКА</span><em>→</em><span>ЩИТ</span><em>→</em><span class="hit">УДАР</span><em>→</em><span>ЗАХВАТ</span></div>
+<div class="lv-steps">
+<div class="lv-step"><span class="num">1</span><span class="bk-label">Стойка</span><p>Пауза 2–3 секунды. Ловушка рассчитана на быструю реакцию — пауза её ломает.</p></div>
+<div class="lv-step"><span class="num">2</span><span class="bk-label">Щит</span><p>Короткая нейтральная фраза: «Интересно», «Понимаю», «Слышу вас», «Возможно». Вы не соглашаетесь и не спорите. После щита — точка или «и», и никогда не говорите «но»: слово «но» обнуляет ваш щит и создаёт конфликт!</p></div>
+<div class="lv-step hit"><span class="num">3</span><span class="bk-label">Удар</span><p>Приём, который обезвреживает ловушку. Три примера контратаки — в следующем разделе.</p></div>
+<div class="lv-step"><span class="num">4</span><span class="bk-label">Захват</span><p>Возвращаете разговор себе: вопросом («Что предлагаете?») или призывом («Давайте вернёмся к…»). В некоторых Контратаках Удар и Захват делается одной фразой, как уже сказано выше.</p></div>
+</div>
+<p class="lv-note">Стойка — молча. Щит, Удар и Захват говорите вслух: в разборах ниже это готовые фразы.</p>
+<p class="lv-note">Каждая контратака — карта раздела «Контратаки» в колоде «Ловушки». На обороте карты — шпаргалка с этими четырьмя шагами и пример.</p>
+<h4 class="bk-h3">Три контратаки на все пять ловушек</h4>
+<p>Каждая из трёх контратак ниже работает против всех пяти ловушек. Выберите ту, что ближе вам по характеру, и вставьте её на шаг «Удар».</p>
+<div class="lv-kpair" id="k-1"><img class="f" src="img/k1_face.webp" alt="Карта контратаки I, лицо" width="720" height="1066"><img class="b" src="img/k1_back.webp" alt="Карта контратаки I, оборот со шпаргалкой" width="720" height="1066"></div>
+<div class="lv-seg"><button class="on" data-s="f">ЛИЦО</button><button data-s="b">ОБОРОТ</button></div>
+<span class="lv-fac">ЛЕГИОНЕРЫ · КОНТРАТАКИ</span>
+<div class="lv-formula"><span class="bk-label">Формула</span><p><span>«Что именно…?»</span> · <span>«Кто именно…?»</span> · <span>«Как, по-вашему…?»</span></p></div>
+<p><strong>Почему работает:</strong> манипуляция держится на размытости. Вопрос требует конкретики и возвращает ответственность собеседнику.</p>
+<p><strong>Как говорить:</strong> с искренним интересом. Вопрос уже возвращает вам разговор — отдельный захват не нужен.</p>
+<div class="lv-kpair" id="k-2"><img class="f" src="img/k2_face.webp" alt="Карта контратаки II, лицо" width="720" height="1066"><img class="b" src="img/k2_back.webp" alt="Карта контратаки II, оборот со шпаргалкой" width="720" height="1066"></div>
+<div class="lv-seg"><button class="on" data-s="f">ЛИЦО</button><button data-s="b">ОБОРОТ</button></div>
+<span class="lv-fac">ЛЕГИОНЕРЫ · КОНТРАТАКИ</span>
+<div class="lv-formula"><span class="bk-label">Формула</span><p>«Я замечаю, что [что происходит]».</p></div>
+<p><strong>Почему работает:</strong> ловушка действует, пока её не видно. Названная вслух, она теряет силу.</p>
+<p><strong>Как говорить:</strong> спокойно, без обвинения — вы описываете, а не нападаете.</p>
+<div class="lv-kpair" id="k-3"><img class="f" src="img/k3_face.webp" alt="Карта контратаки III, лицо" width="720" height="1066"><img class="b" src="img/k3_back.webp" alt="Карта контратаки III, оборот со шпаргалкой" width="720" height="1066"></div>
+<div class="lv-seg"><button class="on" data-s="f">ЛИЦО</button><button data-s="b">ОБОРОТ</button></div>
+<span class="lv-fac">ПАТРИЦИИ · КОНТРАТАКИ</span>
+<div class="lv-formula"><span class="bk-label">Формула</span><p><span>«Понимаю [их довод].</span> <span>И всё же [моя позиция]».</span></p></div>
+<p><strong>Почему работает:</strong> спокойный повтор показывает, что давление не действует. Спорить и доказывать не нужно.</p>
+<p><strong>Как говорить:</strong> теми же словами, если давят снова. Два-три раза — и давление заканчивается.</p>
+<h4 class="bk-h3" id="arsenal">Полный арсенал</h4>
+<p>Здесь разобраны три контратаки. Всего их десять, и на любую из 29 ловушек есть свой ответ.</p>
+<div class="lv-wide"><div class="lv-ars"><a href="#k-1"><img src="img/k1_face.webp" alt="Контратака I. Встречный вопрос" width="720" height="1066"><span class="tg in">в методичке</span></a><a href="#k-2"><img src="img/k2_face.webp" alt="Контратака II. Разоблачение" width="720" height="1066"><span class="tg in">в методичке</span></a><a href="#k-3"><img src="img/k3_face.webp" alt="Контратака III. Константа" width="720" height="1066"><span class="tg in">в методичке</span></a><div class="lock"><img src="img/k4_face.webp" alt="Контратака IV. Подтекст" width="480" height="711"><span class="tg out">на программах</span></div><div class="lock"><img src="img/k5_face.webp" alt="Контратака V. Доля правды" width="480" height="711"><span class="tg out">на программах</span></div><div class="lock"><img src="img/k6_face.webp" alt="Контратака VI. Закон" width="480" height="711"><span class="tg out">на программах</span></div><div class="lock"><img src="img/k7_face.webp" alt="Контратака VII. Запись" width="480" height="711"><span class="tg out">на программах</span></div><div class="lock"><img src="img/k8_face.webp" alt="Контратака VIII. Эхо" width="480" height="711"><span class="tg out">на программах</span></div><div class="lock"><img src="img/k9_face.webp" alt="Контратака IX. Гипербола" width="480" height="711"><span class="tg out">на программах</span></div><div class="lock"><img src="img/k10_face.webp" alt="Контратака X. Кредо" width="480" height="711"><span class="tg out">на программах</span></div></div></div>
+<p>Остальные 7 контратак, 24 ловушки и то, как отвечать на каждую, разбираем на программах Вадима Палий.</p>
+<section class="bk-ch" id="traps">
+<span class="bk-kick">ЧАСТЬ IV</span><h2>5 частых ловушек и контратаки к ним</h2><div class="bk-rule"></div></section>
+<p>Эти пять ловушек встречаются очень часто — на работе, в сделках и дома. У каждой карты в моей методологии есть латинское имя.</p>
+<div class="bk-face bk-face-dark" id="trap-1"><div class="bk-face-top"><span>I</span><span>ЛОВУШКА</span></div><div class="bk-face-emb"><img class="bk-med" src="img/med_sic.png" alt="Медальон колоды «Сикарии»"></div><h3>Газлайтинг</h3><span class="bk-lat">Fallacia</span><span class="bk-pron">фалла́ция — «обман»</span><div class="bk-face-rule"></div><p class="bk-face-motto">«Вы всё не так поняли»</p><div class="bk-face-bot">СИКАРИИ · ЛОВУШКИ</div></div>
+<p class="lv-lead">Вас заставляют сомневаться в том, что вы видели и слышали.</p>
+<span class="bk-label bk-label-out">Как звучит</span>
+<div class="bk-plays"><div class="bk-play"><span class="bk-chip">На переговорах</span><p>«Мы такого не обещали. Вы всё неправильно поняли»</p></div><div class="bk-play"><span class="bk-chip">На работе</span><p>«Я не говорил сдавать к пятнице. Вы что-то перепутали»</p></div><div class="bk-play"><span class="bk-chip">Дома</span><p>«Я такого не говорила. Не придумывай»</p></div></div>
+<div class="bk-panel lv-know"><span class="bk-label">Как узнать</span><p>вам говорят, что вы не слышали или не видели того, что было.</p></div>
+<p><strong>Почему работает.</strong> уверенному тону мы верим больше, чем собственной памяти. Чтобы не спорить, проще уступить.</p>
+<div class="lv-scene"><div class="hd">Как ответить · <a href="#k-2">Разоблачение</a></div><div class="lv-st"><b>Стойка</b><i>пауза 2–3 секунды</i></div><div class="lv-st"><b>Щит</b><span>«Интересно»</span></div><div class="lv-st hit"><b>Удар</b><span>«Я замечаю, что мы спорим уже не о деле, а о том, кто что помнит»</span></div><div class="lv-st"><b>Захват</b><span>«Давайте сверимся с перепиской и запишем, о чём договорились»</span></div></div>
+<div class="lv-alt"><span class="bk-label">Другие удары</span><p><a href="#k-1">Встречный вопрос</a>«Хорошо. Как, по-вашему, звучала договорённость?»</p><p><a href="#k-3">Константа</a>«Понимаю, что вы помните иначе. И всё же я слышал: срок — пятница»</p></div>
+<div class="bk-plaque"><span class="bk-label">Главное</span><p>спорьте не о памяти, а о фактах.</p></div>
+<div class="bk-face bk-face-dark" id="trap-2"><div class="bk-face-top"><span>II</span><span>ЛОВУШКА</span></div><div class="bk-face-emb"><img class="bk-med" src="img/med_sic.png" alt="Медальон колоды «Сикарии»"></div><h3>Изоляция</h3><span class="bk-lat">Solitudo</span><span class="bk-pron">соли́тудо — «одиночество»</span><div class="bk-face-rule"></div><p class="bk-face-motto">«Решите сейчас и сами»</p><div class="bk-face-bot">СИКАРИИ · ЛОВУШКИ</div></div>
+<p class="lv-lead">Вас отрезают от тех, кто мог бы заметить подвох.</p>
+<span class="bk-label bk-label-out">Как звучит</span>
+<div class="bk-plays"><div class="bk-play"><span class="bk-chip">На переговорах</span><p>«Предложение только для вас. Советоваться ни с кем не нужно — решим сейчас, пока оно в силе»</p></div><div class="bk-play"><span class="bk-chip">На работе</span><p>«Давайте решим между нами, руководству пока не говорим»</p></div><div class="bk-play"><span class="bk-chip">Дома</span><p>«Зачем звонить родителям? Решим сами, прямо сейчас»</p></div></div>
+<div class="bk-panel lv-know"><span class="bk-label">Как узнать</span><p>вас отговаривают советоваться и торопят.</p></div>
+<p><strong>Почему работает.</strong> без советчика некому заметить подвох, а спешка не даёт подумать.</p>
+<div class="lv-scene"><div class="hd">Как ответить · <a href="#k-2">Разоблачение</a></div><div class="lv-st"><b>Стойка</b><i>пауза 2–3 секунды</i></div><div class="lv-st"><b>Щит</b><span>«Слышу вас»</span></div><div class="lv-st hit"><b>Удар</b><span>«Я замечаю, что меня просят решить быстро и ни с кем не советоваться»</span></div><div class="lv-st"><b>Захват</b><span>«Важные решения я принимаю после совета. Отвечу завтра до 12:00»</span></div></div>
+<div class="lv-alt"><span class="bk-label">Другие удары</span><p><a href="#k-1">Встречный вопрос</a>«Почему решать нужно именно сейчас и без моих партнёров?»</p><p><a href="#k-3">Константа</a>«Понимаю, хочется решить сегодня. И всё же такие решения я принимаю после совета»</p></div>
+<div class="bk-plaque"><span class="bk-label">Главное</span><p>хорошее предложение выдержит один звонок.</p></div>
+<div class="bk-face bk-face-dark" id="trap-5"><div class="bk-face-top"><span>V</span><span>ЛОВУШКА</span></div><div class="bk-face-emb"><img class="bk-med" src="img/med_sic.png" alt="Медальон колоды «Сикарии»"></div><h3>Нормализация</h3><span class="bk-lat">Mos</span><span class="bk-pron">мос — «обычай»</span><div class="bk-face-rule"></div><p class="bk-face-motto">«Все так делают»</p><div class="bk-face-bot">СИКАРИИ · ЛОВУШКИ</div></div>
+<p class="lv-lead">Вместо доводов — давление толпы.</p>
+<span class="bk-label bk-label-out">Как звучит</span>
+<div class="bk-plays"><div class="bk-play"><span class="bk-chip">На переговорах</span><p>«Все так работают. Вы же не хотите отстать от рынка?»</p></div><div class="bk-play"><span class="bk-chip">На работе</span><p>«Все в отделе задерживаются по вечерам — это нормально»</p></div><div class="bk-play"><span class="bk-chip">Дома</span><p>«У всех нормальных семей давно есть дача»</p></div></div>
+<div class="bk-panel lv-know"><span class="bk-label">Как узнать</span><p>вместо доводов — ссылка на «всех».</p></div>
+<p><strong>Почему работает.</strong> страх оказаться «не как все» сильнее любых аргументов.</p>
+<div class="lv-scene"><div class="hd">Как ответить · <a href="#k-1">Встречный вопрос</a></div><div class="lv-st"><b>Стойка</b><i>пауза 2–3 секунды</i></div><div class="lv-st"><b>Щит</b><span>«Возможно»</span></div><div class="lv-st hit"><b>Удар · Захват</b><span>«Кто именно так работает и с каким результатом?»</span></div></div>
+<div class="lv-alt"><span class="bk-label">Другие удары</span><p><a href="#k-2">Разоблачение</a>«Я замечаю, что меня убеждают тем, что так делают все. Давайте обсудим, что это даст именно мне»</p><p><a href="#k-3">Константа</a>«Да, многие так делают. И всё же мне этот вариант не подходит»</p></div>
+<div class="bk-plaque"><span class="bk-label">Главное</span><p>«все» — не аргумент. Аргумент — ваша мерка.</p></div>
+<div class="bk-face bk-face-dark" id="trap-6"><div class="bk-face-top"><span>VI</span><span>ЛОВУШКА</span></div><div class="bk-face-emb"><img class="bk-med" src="img/med_sic.png" alt="Медальон колоды «Сикарии»"></div><h3>Подмена условий</h3><span class="bk-lat">Mutatio</span><span class="bk-pron">мута́цио — «подмена»</span><div class="bk-face-rule"></div><p class="bk-face-motto">«Договорились. Только…»</p><div class="bk-face-bot">СИКАРИИ · ЛОВУШКИ</div></div>
+<p class="lv-lead">Условия меняются после того, как вы сказали «да».</p>
+<span class="bk-label bk-label-out">Как звучит</span>
+<div class="bk-plays"><div class="bk-play"><span class="bk-chip">На переговорах</span><p>«Договорились. Только доставка оплачивается отдельно — у нас так принято»</p></div><div class="bk-play"><span class="bk-chip">На работе</span><p>«Премию дадим. Только сначала закроете ещё один проект»</p></div><div class="bk-play"><span class="bk-chip">Дома</span><p>«Едем на море. Только сначала доделаем ремонт»</p></div></div>
+<div class="bk-panel lv-know"><span class="bk-label">Как узнать</span><p>условия меняются после вашего согласия.</p></div>
+<p><strong>Почему работает.</strong> после «да» хочется оставаться последовательным, и отступать уже неловко.</p>
+<p><strong>Честная версия:</strong> условия меняются открыто и до того, как вы согласились.</p>
+<div class="lv-scene"><div class="hd">Как ответить · <a href="#k-3">Константа</a></div><div class="lv-st"><b>Стойка</b><i>пауза 2–3 секунды</i></div><div class="lv-st"><b>Щит</b><span>«Понимаю»</span></div><div class="lv-st hit"><b>Удар</b><span>«И всё же мы договорились о цене с доставкой»</span></div><div class="lv-st"><b>Захват</b><span>«Давайте зафиксируем все условия письменно, до оплаты»</span></div></div>
+<div class="lv-alt"><span class="bk-label">Другие удары</span><p><a href="#k-1">Встречный вопрос</a>«Почему об этом не сказали, когда мы обсуждали цену?»</p><p><a href="#k-2">Разоблачение</a>«Я замечаю, что после договорённости появилось новое условие»</p></div>
+<div class="bk-plaque"><span class="bk-label">Главное</span><p>новые условия — новое решение.</p></div>
+<div class="bk-face bk-face-dark" id="trap-20"><div class="bk-face-top"><span>XX</span><span>ЛОВУШКА</span></div><div class="bk-face-emb"><img class="bk-med" src="img/med_sic.png" alt="Медальон колоды «Сикарии»"></div><h3>Ложные догово&shy;рённости</h3><span class="bk-lat">Pactum fictum</span><span class="bk-pron">па́ктум фи́ктум — «мнимый договор»</span><div class="bk-face-rule"></div><p class="bk-face-motto">«Мы же договорились»</p><div class="bk-face-bot">СИКАРИИ · ЛОВУШКИ</div></div>
+<p class="lv-lead">Ссылка на договорённость, которой не было.</p>
+<span class="bk-label bk-label-out">Как звучит</span>
+<div class="bk-plays"><div class="bk-play"><span class="bk-chip">На переговорах</span><p>«Мы же уже договорились, что цена не обсуждается»</p></div><div class="bk-play"><span class="bk-chip">На работе</span><p>«Мы же решили на планёрке, что отчёт делаете вы»</p></div><div class="bk-play"><span class="bk-chip">Дома</span><p>«Мы же договорились, что праздники проводим у моих родителей»</p></div></div>
+<div class="bk-panel lv-know"><span class="bk-label">Как узнать</span><p>ссылаются на договорённость, которой не было.</p></div>
+<p><strong>Почему работает.</strong> уверенная ссылка на прошлое заставляет сомневаться — вдруг и правда договорились.</p>
+<div class="lv-scene"><div class="hd">Как ответить · <a href="#k-3">Константа</a></div><div class="lv-st"><b>Стойка</b><i>пауза 2–3 секунды</i></div><div class="lv-st"><b>Щит</b><span>«Понимаю»</span></div><div class="lv-st hit"><b>Удар</b><span>«И всё же о цене мы ещё не договаривались»</span></div><div class="lv-st"><b>Захват</b><span>«Давайте обсудим её сейчас»</span></div></div>
+<div class="lv-alt"><span class="bk-label">Другие удары</span><p><a href="#k-1">Встречный вопрос</a>«Когда именно мы об этом договорились?»</p><p><a href="#k-2">Разоблачение</a>«Я замечаю, что мы ссылаемся на договорённость, которой не было»</p></div>
+<div class="bk-plaque"><span class="bk-label">Главное</span><p>что не решено — обсуждается сейчас.</p></div>
+<section class="bk-ch" id="deck">
+<span class="bk-kick">ЧАСТЬ V</span><h2>Вся колода ловушек</h2><div class="bk-rule"></div></section>
+<p>В колоде «Ловушки» 29 карт. Пять разобраны в этой методичке — остальные 24 мы изучаем и отрабатываем на программах.</p>
+<div class="bk-deck"><div class="bk-deck-head"><img class="bk-med" src="img/med_sic.png" alt="Медальон колоды"><span class="bk-kick">ФРАКЦИЯ «СИКАРИИ». КОЛОДА ЛОВУШЕК</span></div><div class="bk-deck-grid"><a class="bk-mini open lv-mini" href="#trap-1" data-n="I" data-nm="Газлайтинг" data-lat="Fallacia — фалла́ция, &laquo;обман&raquo;" data-s="Заставить сомневаться в собственном восприятии фактов" data-w="в методичке"><span class="n">I</span><span class="bk-mini-tag">в методичке</span><span class="bk-mini-nm">Газлайтинг</span></a><a class="bk-mini open lv-mini" href="#trap-2" data-n="II" data-nm="Изоляция" data-lat="Solitudo — соли́тудо, &laquo;одиночество&raquo;" data-s="Отрезать от советчиков, чтобы решение пришло быстрее" data-w="в методичке"><span class="n">II</span><span class="bk-mini-tag">в методичке</span><span class="bk-mini-nm">Изоляция</span></a><div class="bk-mini lv-mini" data-n="III" data-nm="Вина по умолчанию" data-lat="Culpa — ку́льпа, &laquo;вина&raquo;" data-s="Назначить виноватым без разбора" data-w="на программах"><span class="n">III</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Вина по умолчанию</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="IV" data-nm="Снисходительность" data-lat="Fastidium — фасти́диум, &laquo;высокомерие&raquo;" data-s="Говорить свысока, с позиции старшего и знающего" data-w="на программах"><span class="n">IV</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Снисходительность</span><span class="bk-mini-tag">на программах</span></div><a class="bk-mini open lv-mini" href="#trap-5" data-n="V" data-nm="Нормализация" data-lat="Mos — мос, &laquo;обычай&raquo;" data-s="&laquo;Все так делают — значит, и вы должны&raquo;" data-w="в методичке"><span class="n">V</span><span class="bk-mini-tag">в методичке</span><span class="bk-mini-nm">Нормализация</span></a><a class="bk-mini open lv-mini" href="#trap-6" data-n="VI" data-nm="Подмена условий" data-lat="Mutatio — мута́цио, &laquo;подмена&raquo;" data-s="Согласовать условия, а после согласия поменять их" data-w="в методичке"><span class="n">VI</span><span class="bk-mini-tag">в методичке</span><span class="bk-mini-nm">Подмена условий</span></a><div class="bk-mini lv-mini" data-n="VII" data-nm="Разделяй и властвуй" data-lat="Divide et impera — ди́виде эт и́мпера" data-s="Сталкивать интересы участников" data-w="на программах"><span class="n">VII</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Разделяй и властвуй</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="VIII" data-nm="Лесть-ловушка" data-lat="Adulatio — адула́цио, &laquo;лесть&raquo;" data-s="Похвала, после которой неловко отказать" data-w="на программах"><span class="n">VIII</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Лесть-ловушка</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="IX" data-nm="Пустое обещание" data-lat="Promissum vanum — проми́ссум ва́нум" data-s="Расплачиваться обещаниями без сроков и конкретики" data-w="на программах"><span class="n">IX</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Пустое обещание</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="X" data-nm="Вынужденный приговор" data-lat="Sententia — сенте́нция, &laquo;приговор&raquo;" data-s="Заставить публично осудить кого-то: любой ответ вредит" data-w="на программах"><span class="n">X</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Вынужденный приговор</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="XI" data-nm="Отравленный комплимент" data-lat="Venenum in melle — вене́нум ин ме́лле, &laquo;яд в мёде&raquo;" data-s="Критика в обёртке похвалы" data-w="на программах"><span class="n">XI</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Отравленный комплимент</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="XII" data-nm="Слухи" data-lat="Rumor — ру́мор, &laquo;слух&raquo;" data-s="Сослаться на анонимных &laquo;людей&raquo;" data-w="на программах"><span class="n">XII</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Слухи</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="XIII" data-nm="Двойной вопрос" data-lat="Multae quaestiones — му́льтэ квэстио́нэс" data-s="Вшить в вопрос недоказанное утверждение" data-w="на программах"><span class="n">XIII</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Двойной вопрос</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="XIV" data-nm="Клеймо" data-lat="Nota — но́та, &laquo;отметка позора&raquo;" data-s="Вшить ярлык: любое &laquo;да&raquo; или &laquo;нет&raquo; его подтверждает" data-w="на программах"><span class="n">XIV</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Клеймо</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="XV" data-nm="Разговор через голову" data-lat="Tertius — те́рциус, &laquo;третий&raquo;" data-s="Говорить о человеке в третьем лице при нём" data-w="на программах"><span class="n">XV</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Разговор через голову</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="XVI" data-nm="Двойное послание" data-lat="Duplex — ду́плекс, &laquo;двойной&raquo;" data-s="Слова говорят одно, тон — другое" data-w="на программах"><span class="n">XVI</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Двойное послание</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="XVII" data-nm="Мистификация" data-lat="Fictio — фи́кцио, &laquo;вымысел&raquo;" data-s="Переписать за человека его чувства" data-w="на программах"><span class="n">XVII</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Мистификация</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="XVIII" data-nm="Ответ мимо" data-lat="Aversio — аве́рсио, &laquo;отворот&raquo;" data-s="Ответить не на вопрос, а на соседнюю тему" data-w="на программах"><span class="n">XVIII</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Ответ мимо</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="XIX" data-nm="Чтение мыслей" data-lat="Divinatio — дивина́цио, &laquo;прорицание&raquo;" data-s="Приписать намерения и спорить уже с ними" data-w="на программах"><span class="n">XIX</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Чтение мыслей</span><span class="bk-mini-tag">на программах</span></div><a class="bk-mini open lv-mini" href="#trap-20" data-n="XX" data-nm="Ложные договорённости" data-lat="Pactum fictum — па́ктум фи́ктум, &laquo;мнимый договор&raquo;" data-s="Сослаться на договорённость, которой не было" data-w="в методичке"><span class="n">XX</span><span class="bk-mini-tag">в методичке</span><span class="bk-mini-nm">Ложные договорённости</span></a><div class="bk-mini lv-mini" data-n="XXI" data-nm="Туман" data-lat="Nebula — не́була, &laquo;туман&raquo;" data-s="Размытое требование без мерила: всегда окажется &laquo;не то&raquo;" data-w="на программах"><span class="n">XXI</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Туман</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="XXII" data-nm="Пренебрежение" data-lat="Neglegentia — неглиге́нция, &laquo;небрежность&raquo;" data-s="Заниматься своими делами, пока вы говорите" data-w="на программах"><span class="n">XXII</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Пренебрежение</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="XXIII" data-nm="Обесценивание" data-lat="Contemptio — конте́мпцио, &laquo;пренебрежение&raquo;" data-s="Отбросить предложение сравнением с &laquo;другими&raquo;" data-w="на программах"><span class="n">XXIII</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Обесценивание</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="XXIV" data-nm="Ещё одна мелочь" data-lat="Paulatim — паула́тим, &laquo;понемногу&raquo;" data-s="Требовать уступки по одной, чтобы каждая казалась мелочью" data-w="на программах"><span class="n">XXIV</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Ещё одна мелочь</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="XXV" data-nm="Укол шуткой" data-lat="Cavillatio — кавилла́цио, &laquo;насмешка&raquo;" data-s="Унизить через шутку: ответите всерьёз — &laquo;шуток не понимаете&raquo;, промолчите — согласились" data-w="на программах"><span class="n">XXV</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Укол шуткой</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="XXVI" data-nm="Смех" data-lat="Risus — ри́зус, &laquo;смех&raquo;" data-s="Раскрытую манипуляцию обратить в шутку" data-w="на программах"><span class="n">XXVI</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Смех</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="XXVII" data-nm="Пустяк" data-lat="Nugae — ну́гэ, &laquo;безделицы&raquo;" data-s="Подать серьёзную просьбу как мелочь" data-w="на программах"><span class="n">XXVII</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Пустяк</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="XXVIII" data-nm="Отталкивание" data-lat="Repulsio — репу́льсио, &laquo;отталкивание&raquo;" data-s="Отговаривать &laquo;по-дружески&raquo;, чтобы разжечь желание" data-w="на программах"><span class="n">XXVIII</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Отталкивание</span><span class="bk-mini-tag">на программах</span></div><div class="bk-mini lv-mini" data-n="XXIX" data-nm="Ярлык" data-lat="Titulus — ти́тулус, &laquo;табличка&raquo;" data-s="Навесить роль и через неё потребовать поступок" data-w="на программах"><span class="n">XXIX</span><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#B8902E" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span class="bk-mini-nm">Ярлык</span><span class="bk-mini-tag">на программах</span></div></div><div class="lv-info" id="lv-info"><span class="h">Нажмите на карту, чтобы увидеть её суть.</span></div></div>
+<div class="bk-cta"><p><strong>Все карты колоды мы подробно изучаем и отрабатываем на моих программах: живых и онлайн-тренингах и играх.</strong></p><a class="bk-btn" href="https://cardsofinfluence.vadimpalii.pro/?utm_source=book&utm_medium=lovushki"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Перейти на сайт интенсива</span></a></div>
+<section class="bk-ch" id="intensive">
+<span class="bk-kick">ЧАСТЬ VI</span><h2>Что дальше: интенсив «КАРТЫ ВЛИЯНИЯ»</h2><div class="bk-rule"></div></section>
+<p>Ловушки и контратаки — только часть методологии. Чтобы не только отбиваться, но и вести разговор к нужному результату, нужна вся система.</p>
+<div class="lv-final"><span class="bk-kick">ОНЛАЙН-ИНТЕНСИВ</span><h3>«КАРТЫ ВЛИЯНИЯ»</h3>
+<p>Онлайн-интенсив по методикам убеждения «КАРТЫ ВЛИЯНИЯ» — авторская методология Вадима Палий. Другие авторы учат одному типу приёмов. Здесь все рычаги собраны в одну систему.</p>
+<ul class="bk-list">
+<li><strong>Пять колод влияния:</strong> Статус, Выгода, Доверие, Давление и Ловушки — какая для чего и где она сильна.</li>
+<li><strong>15 приёмов со скриптами</strong> — столько, сколько реально освоить и применить.</li>
+<li><strong>Этапы встречи</strong> — от подготовки до закрытия: какие карты играть на каждом.</li>
+<li><strong>План вашей встречи</strong> — таблица, в которой вы расписываете свой реальный разговор.</li>
+</ul>
+<p>Интенсив вы пройдете за один–три вечера. При внимательном изучении и применении вы выходите с разбором своих реальных разговоров и планом важной встречи.</p>
+<p style="text-align:center;margin:22px 0 0"><a class="lv-btn-gold" href="https://cardsofinfluence.vadimpalii.pro/?utm_source=book&utm_medium=lovushki"><span>Заберите место на интенсиве</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+</div>
+<p class="bk-caption" style="margin-top:10px !important">cardsofinfluence.vadimpalii.pro</p>
+</main>
+<div class="bk-sticky bk-hide" id="lv-sticky"><p><strong>Интенсив «Карты влияния»</strong><span class="lv-sx"> — вся система за один–три вечера</span></p><a class="bk-btn" href="https://cardsofinfluence.vadimpalii.pro/?utm_source=book&utm_medium=lovushki"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Подробнее</span></a></div>
+</div>
+<script>
+document.querySelectorAll('.lv-seg').forEach(function(s){var p=s.previousElementSibling;s.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;s.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});p.classList.toggle('flip',b.dataset.s==='b')});});
+document.querySelectorAll('.lv-kpair').forEach(function(p){p.addEventListener('click',function(){if(innerWidth>=860)return;var s=p.nextElementSibling;var on=!p.classList.contains('flip');p.classList.toggle('flip',on);s.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',(x.dataset.s==='b')===on)})})});
+
+(function(){var info=document.getElementById('lv-info');document.querySelectorAll('.lv-mini').forEach(function(m){m.addEventListener('click',function(e){if(!m.classList.contains('open'))e.preventDefault();document.querySelectorAll('.lv-mini.sel').forEach(function(x){x.classList.remove('sel')});m.classList.add('sel');var d=m.dataset;info.innerHTML='<span class="t">'+d.n+' · '+d.nm+'</span><span class="l">'+d.lat+'</span>'+d.s+' · <span class="h">'+d.w+'</span>';});});})();
+(function(){var s=document.getElementById('lv-sticky'),c=document.querySelector('.bk-cover'),f=document.getElementById('intensive');function u(){var y=c.getBoundingClientRect().bottom,z=f.getBoundingClientRect().top;s.classList.toggle('bk-hide',y>0||z<innerHeight)}addEventListener('scroll',u,{passive:true});u();})();
+</script>
+</body>
+</html>
